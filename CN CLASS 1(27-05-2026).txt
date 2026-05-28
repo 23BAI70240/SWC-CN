@@ -1,0 +1,736 @@
+## 1. What is a Network?
+
+A **computer network** is a collection of interconnected devices that communicate and share resources with each other using communication protocols.
+
+These devices may include:
+
+* Computers
+* Mobile phones
+* Servers
+* Routers
+* Switches
+* Printers
+* IoT devices
+
+The main purpose of a network is:
+
+* Data sharing
+* Resource sharing
+* Communication
+* Internet access
+* Centralized management
+
+---
+
+# Real-World Example
+
+Suppose in a college:
+
+* All computers in the lab are connected.
+* Students can access the internet.
+* Printers are shared.
+* Files can be transferred between systems.
+
+This complete setup is called a **network**.
+
+---
+
+# Types of Networks
+
+| Type | Full Form                 | Range         | Example       |
+| ---- | ------------------------- | ------------- | ------------- |
+| PAN  | Personal Area Network     | Few meters    | Bluetooth     |
+| LAN  | Local Area Network        | Building/Room | College lab   |
+| MAN  | Metropolitan Area Network | City          | City-wide ISP |
+| WAN  | Wide Area Network         | Country/World | Internet      |
+
+---
+
+# Advantages of Networks
+
+1. Resource sharing
+2. Fast communication
+3. Centralized storage
+4. Internet sharing
+5. Backup and security management
+6. Remote access
+
+---
+
+# Disadvantages of Networks
+
+1. Security risks
+2. Virus spreading
+3. Network failures affect many systems
+4. Maintenance cost
+
+---
+
+# Basic Components of a Network
+
+| Component    | Purpose                        |
+| ------------ | ------------------------------ |
+| Switch       | Connects devices inside LAN    |
+| Router       | Connects different networks    |
+| IP Address   | Logical address of device      |
+| MAC Address  | Physical hardware address      |
+| Hub          | Broadcasts data to all devices |
+| Modem        | Connects to ISP                |
+| Access Point | Provides Wi-Fi                 |
+
+---
+
+# Simple Network Architecture
+
+```text
+                 INTERNET
+                     |
+                  ROUTER
+                     |
+                 SWITCH
+          -------------------
+          |    |    |      |
+         PC   PC  Printer Server
+```
+
+---
+
+# 2. Switch and Its Use
+
+## What is a Switch?
+
+A **switch** is a networking device used to connect multiple devices within the same Local Area Network (LAN).
+
+It intelligently sends data only to the intended device.
+
+---
+
+# Main Function of a Switch
+
+A switch:
+
+* Receives data frames
+* Checks destination MAC address
+* Sends data only to the correct device
+
+---
+
+# Example
+
+If:
+
+* PC1 sends data to PC3
+
+The switch:
+
+1. Checks MAC address table
+2. Finds PC3 port
+3. Sends data only to PC3
+
+Unlike a hub, it does NOT send data to all devices.
+
+---
+
+# Uses of a Switch
+
+| Use                  | Description                     |
+| -------------------- | ------------------------------- |
+| Device connectivity  | Connects PCs, printers, servers |
+| Reduces traffic      | Sends data only where needed    |
+| Improves performance | Less collisions                 |
+| LAN communication    | Internal communication          |
+| Security improvement | Controlled data transfer        |
+
+---
+
+# Types of Switches
+
+| Type             | Description             |
+| ---------------- | ----------------------- |
+| Unmanaged Switch | Basic plug-and-play     |
+| Managed Switch   | Configurable and secure |
+| Layer 2 Switch   | Uses MAC addresses      |
+| Layer 3 Switch   | Can perform routing     |
+
+---
+
+# Advantages of Switch
+
+1. Faster communication
+2. Reduces network congestion
+3. Better security
+4. Dedicated bandwidth
+
+---
+
+# Switch Working Diagram
+
+```text
+      SWITCH
+   ----------------
+   |   |   |    |
+  PC1 PC2 PC3 Printer
+```
+
+---
+
+# Difference Between Hub and Switch
+
+| Feature       | Hub              | Switch          |
+| ------------- | ---------------- | --------------- |
+| Data Transfer | Broadcast to all | Sends to target |
+| Speed         | Slow             | Faster          |
+| Intelligence  | No               | Yes             |
+| Collision     | More             | Less            |
+
+---
+
+# 3. IP Address
+
+## What is an IP Address?
+
+An **IP Address (Internet Protocol Address)** is a unique logical address assigned to a device in a network.
+
+It identifies:
+
+* Network
+* Device
+
+Just like a home address identifies a house.
+
+---
+
+# Example of IP Address
+
+```text
+192.168.1.10
+```
+
+---
+
+# Purpose of IP Address
+
+1. Device identification
+2. Communication between systems
+3. Internet access
+4. Routing packets
+
+---
+
+# Types of IP Address
+
+## 1. IPv4
+
+* 32-bit address
+* Written in decimal format
+* Example:
+
+```text
+192.168.1.1
+```
+
+Total possible addresses:
+
+```text
+2^32
+```
+
+---
+
+## 2. IPv6
+
+* 128-bit address
+* Larger address space
+* Example:
+
+```text
+2001:0db8:85a3:0000:0000:8a2e:0370:7334
+```
+
+---
+
+# Public vs Private IP
+
+| Type       | Description               |
+| ---------- | ------------------------- |
+| Public IP  | Used on internet          |
+| Private IP | Used inside local network |
+
+Private IP ranges:
+
+```text
+10.0.0.0 – 10.255.255.255
+172.16.0.0 – 172.31.255.255
+192.168.0.0 – 192.168.255.255
+```
+
+---
+
+# Static vs Dynamic IP
+
+| Type       | Description           |
+| ---------- | --------------------- |
+| Static IP  | Fixed address         |
+| Dynamic IP | Changes automatically |
+
+---
+
+# Structure of IPv4
+
+```text
+192.168.1.10
+```
+
+| Part      | Meaning    |
+| --------- | ---------- |
+| 192.168.1 | Network ID |
+| 10        | Host ID    |
+
+---
+
+# IP Address Classes
+
+| Class | Range        |
+| ----- | ------------ |
+| A     | 1–126        |
+| B     | 128–191      |
+| C     | 192–223      |
+| D     | Multicast    |
+| E     | Experimental |
+
+---
+
+# 4. MAC Address
+
+## What is MAC Address?
+
+A **MAC (Media Access Control) Address** is a unique physical address assigned to a network interface card (NIC).
+
+It is hardcoded by the manufacturer.
+
+---
+
+# Example
+
+```text
+00:1A:2B:3C:4D:5E
+```
+
+---
+
+# Characteristics
+
+| Feature  | Description                |
+| -------- | -------------------------- |
+| Unique   | Different for every device |
+| Physical | Hardware-based             |
+| Layer    | Data Link Layer            |
+| Length   | 48 bits                    |
+
+---
+
+# Purpose of MAC Address
+
+1. Identifies device physically
+2. Used inside LAN communication
+3. Helps switches forward frames
+
+---
+
+# IP vs MAC Address
+
+| Feature  | IP Address    | MAC Address     |
+| -------- | ------------- | --------------- |
+| Type     | Logical       | Physical        |
+| Changes  | Can change    | Usually fixed   |
+| Layer    | Network Layer | Data Link Layer |
+| Used for | Routing       | Local delivery  |
+
+---
+
+# MAC Address Structure
+
+```text
+00:1A:2B:3C:4D:5E
+```
+
+| Part        | Meaning         |
+| ----------- | --------------- |
+| First Half  | Manufacturer ID |
+| Second Half | Device ID       |
+
+---
+
+# 5. Router
+
+## What is a Router?
+
+A **router** is a networking device that connects different networks together and forwards data packets between them.
+
+Most commonly:
+
+* Connects LAN to Internet
+
+---
+
+# Main Function of Router
+
+* Determines best path for data
+* Routes packets between networks
+
+---
+
+# Example
+
+Your home Wi-Fi router:
+
+* Connects your devices to internet
+* Assigns IP addresses
+* Routes traffic
+
+---
+
+# Uses of Router
+
+| Use                | Description                  |
+| ------------------ | ---------------------------- |
+| Internet access    | Connects to ISP              |
+| Packet routing     | Sends packets to destination |
+| Network connection | Connects multiple networks   |
+| Security           | Firewall/NAT                 |
+| Wireless access    | Wi-Fi support                |
+
+---
+
+# Router Working
+
+```text
+ PC ---> Router ---> Internet
+```
+
+The router:
+
+1. Receives packet
+2. Reads destination IP
+3. Finds best route
+4. Forwards packet
+
+---
+
+# Types of Routers
+
+| Type            | Description                |
+| --------------- | -------------------------- |
+| Wired Router    | Uses cables                |
+| Wireless Router | Provides Wi-Fi             |
+| Core Router     | Used in backbone networks  |
+| Edge Router     | Connects external networks |
+
+---
+
+# Router vs Switch
+
+| Feature         | Router             | Switch          |
+| --------------- | ------------------ | --------------- |
+| Connects        | Different networks | Same network    |
+| Uses            | IP Address         | MAC Address     |
+| Layer           | Network Layer      | Data Link Layer |
+| Internet Access | Yes                | No              |
+
+---
+
+# 6. OSI Model
+
+## What is OSI Model?
+
+The **OSI (Open Systems Interconnection) Model** is a conceptual framework that explains how data travels from one device to another over a network.
+
+It divides communication into **7 layers**.
+
+---
+
+# Why OSI Model Was Introduced
+
+Before OSI:
+
+* Different vendors used different communication methods.
+* Devices from different companies had compatibility problems.
+
+OSI standardized communication so:
+
+* Windows can communicate with Linux/Mac.
+* Cisco devices work with HP devices.
+* Different technologies can interoperate.
+
+---
+
+# Advantages of OSI Model
+
+1. Standardization
+2. Interoperability
+3. Easier troubleshooting
+4. Modular design
+5. Vendor independence
+
+---
+
+# 7 Layers of OSI Model
+
+| Layer Number | Layer Name   | Function                   |
+| ------------ | ------------ | -------------------------- |
+| 7            | Application  | User interaction           |
+| 6            | Presentation | Data formatting/encryption |
+| 5            | Session      | Session management         |
+| 4            | Transport    | Reliable delivery          |
+| 3            | Network      | Routing                    |
+| 2            | Data Link    | Frame transfer             |
+| 1            | Physical     | Physical transmission      |
+
+---
+
+# Detailed Explanation of Each Layer
+
+---
+
+# Layer 7 — Application Layer
+
+## Function
+
+Provides services directly to users/applications.
+
+## Examples
+
+* Browser
+* Email
+* FTP
+
+## Protocols
+
+* HTTP
+* HTTPS
+* FTP
+* SMTP
+
+---
+
+# Layer 6 — Presentation Layer
+
+## Function
+
+* Data translation
+* Encryption
+* Compression
+
+## Example
+
+Converting:
+
+* ASCII ↔ Unicode
+* Encryption for HTTPS
+
+---
+
+# Layer 5 — Session Layer
+
+## Function
+
+* Establishes sessions
+* Maintains sessions
+* Terminates sessions
+
+## Example
+
+Video call session management.
+
+---
+
+# Layer 4 — Transport Layer
+
+## Function
+
+* End-to-end communication
+* Error checking
+* Flow control
+
+## Protocols
+
+* TCP
+* UDP
+
+---
+
+# TCP vs UDP
+
+| Feature        | TCP          | UDP             |
+| -------------- | ------------ | --------------- |
+| Reliable       | Yes          | No              |
+| Speed          | Slower       | Faster          |
+| Error Checking | Yes          | Minimal         |
+| Example        | Web browsing | Video streaming |
+
+---
+
+# Layer 3 — Network Layer
+
+## Function
+
+* Logical addressing
+* Routing
+
+## Device
+
+* Router
+
+## Protocols
+
+* IP
+* ICMP
+
+---
+
+# Layer 2 — Data Link Layer
+
+## Function
+
+* MAC addressing
+* Frame transfer
+* Error detection
+
+## Device
+
+* Switch
+
+---
+
+# Layer 1 — Physical Layer
+
+## Function
+
+* Transfers raw bits
+
+## Examples
+
+* Cables
+* Fiber optics
+* Electrical signals
+
+---
+
+# Data Encapsulation
+
+As data moves down OSI layers:
+
+| Layer       | Data Unit |
+| ----------- | --------- |
+| Application | Data      |
+| Transport   | Segment   |
+| Network     | Packet    |
+| Data Link   | Frame     |
+| Physical    | Bits      |
+
+---
+
+# OSI Data Flow
+
+```text
+Sender
+Application
+Presentation
+Session
+Transport
+Network
+Data Link
+Physical
+       ↓
+Transmission Media
+       ↓
+Physical
+Data Link
+Network
+Transport
+Session
+Presentation
+Application
+Receiver
+```
+
+---
+
+# Devices Working at Different OSI Layers
+
+| Device  | Layer         |
+| ------- | ------------- |
+| Hub     | Layer 1       |
+| Switch  | Layer 2       |
+| Router  | Layer 3       |
+| Gateway | Higher Layers |
+
+---
+
+# Mnemonic for OSI Layers
+
+Top to Bottom:
+
+```text
+All People Seem To Need Data Processing
+```
+
+Bottom to Top:
+
+```text
+Please Do Not Throw Sausage Pizza Away
+```
+
+---
+
+# Important Interview Questions
+
+## 1. Difference between Switch and Router?
+
+| Switch                  | Router                      |
+| ----------------------- | --------------------------- |
+| Connects devices in LAN | Connects different networks |
+| Uses MAC                | Uses IP                     |
+| Layer 2                 | Layer 3                     |
+
+---
+
+## 2. Difference between IP and MAC?
+
+| IP               | MAC                     |
+| ---------------- | ----------------------- |
+| Logical address  | Physical address        |
+| Changeable       | Mostly fixed            |
+| Used for routing | Used for local delivery |
+
+---
+
+## 3. Why OSI model is important?
+
+* Standard communication
+* Easier troubleshooting
+* Vendor interoperability
+* Modular networking
+
+---
+
+# Conclusion
+
+Networking enables communication between devices and forms the foundation of the internet and modern computing.
+
+Important components:
+
+* **Switch** → Connects devices in LAN
+* **Router** → Connects networks
+* **IP Address** → Logical identity
+* **MAC Address** → Physical identity
+* **OSI Model** → Standard communication framework
+
+These concepts are fundamental in:
+
+* Computer Networks
+* Cybersecurity
+* Cloud Computing
+* Full Stack Development
+* DevOps
+* System Administration
